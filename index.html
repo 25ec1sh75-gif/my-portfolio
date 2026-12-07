@@ -1,0 +1,403 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shagun Mahoviya | Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #faf9f7;
+            color: #242424;
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.7;
+        }
+
+        .container {
+            width: 88%;
+            max-width: 1050px;
+            margin: auto;
+        }
+
+        nav {
+            height: 85px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 1px solid #e9e6e2;
+        }
+
+        .logo {
+            font-size: 21px;
+            font-weight: 700;
+            letter-spacing: -1px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #666;
+            font-size: 13px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #9474bd;
+        }
+
+        .hero {
+            padding: 125px 0 110px;
+        }
+
+        .eyebrow {
+            color: #9474bd;
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 22px;
+        }
+
+        h1 {
+            font-size: clamp(48px, 8vw, 82px);
+            line-height: 1.08;
+            letter-spacing: -4px;
+            font-weight: 600;
+            max-width: 850px;
+        }
+
+        h1 span {
+            color: #9474bd;
+        }
+
+        .intro {
+            max-width: 550px;
+            color: #777;
+            font-size: 16px;
+            margin-top: 25px;
+        }
+
+        .hero-link {
+            display: inline-block;
+            margin-top: 32px;
+            text-decoration: none;
+            color: #242424;
+            font-size: 14px;
+            font-weight: 600;
+            border-bottom: 1px solid #9474bd;
+            padding-bottom: 5px;
+        }
+
+        section {
+            padding: 75px 0;
+            border-top: 1px solid #e9e6e2;
+        }
+
+        .section-heading {
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #9474bd;
+            margin-bottom: 30px;
+            font-weight: 600;
+        }
+
+        .about-text {
+            max-width: 750px;
+            font-size: 19px;
+            line-height: 1.9;
+            color: #555;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .skill {
+            padding: 9px 17px;
+            border: 1px solid #e5e0e9;
+            border-radius: 30px;
+            color: #555;
+            font-size: 13px;
+            transition: 0.3s;
+        }
+
+        .skill:hover {
+            background: #eee8f5;
+            border-color: #c9b6df;
+        }
+
+        .project {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 25px;
+            padding: 25px 0;
+            border-bottom: 1px solid #e9e6e2;
+        }
+
+        .project:first-of-type {
+            border-top: 1px solid #e9e6e2;
+        }
+
+        .project h3 {
+            font-size: 19px;
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+
+        .project p {
+            max-width: 600px;
+            color: #777;
+            font-size: 14px;
+        }
+
+        .project span {
+            color: #9474bd;
+            font-size: 12px;
+            white-space: nowrap;
+        }
+
+        .learning-text {
+            color: #666;
+            max-width: 650px;
+        }
+
+        .contact {
+            background: #f1edf5;
+            padding: 55px;
+            border-radius: 5px;
+        }
+
+        .contact h2 {
+            font-size: 36px;
+            letter-spacing: -1px;
+            margin-bottom: 12px;
+        }
+
+        .contact p {
+            color: #666;
+            margin-bottom: 22px;
+        }
+
+        .email {
+            color: #8060a8;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 15px;
+            overflow-wrap: anywhere;
+        }
+
+        footer {
+            padding: 28px 0;
+            color: #888;
+            font-size: 12px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                width: 90%;
+            }
+
+            nav {
+                height: auto;
+                padding: 22px 0;
+                align-items: flex-start;
+                gap: 15px;
+                flex-direction: column;
+            }
+
+            nav ul {
+                gap: 17px;
+                flex-wrap: wrap;
+            }
+
+            .hero {
+                padding: 90px 0;
+            }
+
+            h1 {
+                letter-spacing: -2px;
+            }
+
+            section {
+                padding: 55px 0;
+            }
+
+            .about-text {
+                font-size: 16px;
+            }
+
+            .project {
+                flex-direction: column;
+                gap: 8px;
+            }
+
+            .contact {
+                padding: 30px 22px;
+            }
+
+            footer {
+                gap: 10px;
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <nav>
+
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <header class="hero">
+            <p class="eyebrow">
+                Electrical and Computer Engineering Student
+            </p>
+
+            <h1>
+                Hello, I'm<br>
+                <span>Shagun Mahoviya.</span>
+            </h1>
+
+            <p class="intro">
+                A second-year engineering student at MITS Gwalior,
+                exploring technology, programming and creative
+                ways to solve problems.
+            </p>
+
+            <a href="#projects" class="hero-link">
+                Explore my work ↓
+            </a>
+        </header>
+
+        <section id="about">
+            <p class="section-heading">01 / About</p>
+
+            <p class="about-text">
+                I am an Electrical and Computer Engineering student
+                at MITS Gwalior. I am interested in programming,
+                web development and technology. Currently, I am
+                strengthening my fundamentals and learning by
+                building small practical projects.
+            </p>
+        </section>
+
+        <section id="skills">
+            <p class="section-heading">02 / Skills</p>
+
+            <div class="skills">
+                <span class="skill">C++</span>
+                <span class="skill">Python</span>
+                <span class="skill">HTML</span>
+                <span class="skill">CSS</span>
+                <span class="skill">Git</span>
+                <span class="skill">GitHub</span>
+                <span class="skill">Data Structures</span>
+            </div>
+        </section>
+
+        <section id="projects">
+            <p class="section-heading">03 / Practice Projects</p>
+
+            <div class="project">
+                <div>
+                    <h3>Student Grade Calculator</h3>
+                    <p>
+                        A Python project designed to calculate
+                        student percentages and grades from marks.
+                    </p>
+                </div>
+                <span>Python</span>
+            </div>
+
+            <div class="project">
+                <div>
+                    <h3>Personal Portfolio</h3>
+                    <p>
+                        A simple responsive website to present
+                        personal information, skills and work.
+                    </p>
+                </div>
+                <span>HTML / CSS</span>
+            </div>
+
+            <div class="project">
+                <div>
+                    <h3>To-Do List</h3>
+                    <p>
+                        A basic task management application
+                        for organizing everyday activities.
+                    </p>
+                </div>
+                <span>HTML / CSS / JS</span>
+            </div>
+        </section>
+
+        <section>
+            <p class="section-heading">04 / Currently Learning</p>
+
+            <p class="learning-text">
+                Improving programming fundamentals, exploring
+                data structures and algorithms, and developing
+                practical web development skills.
+            </p>
+        </section>
+
+        <section id="contact">
+            <div class="contact">
+                <p class="section-heading">05 / Contact</p>
+
+                <h2>Let's connect.</h2>
+
+                <p>
+                    Have an idea or just want to say hello?
+                    Feel free to reach out.
+                </p>
+
+                <a class="email"
+                   href="mailto:25ec1sh75@mitsgwl.ac.in">
+                    25ec1sh75@mitsgwl.ac.in
+                </a>
+            </div>
+        </section>
+
+        <footer>
+            <span>© 2026 Shagun Mahoviya</span>
+            <span>Designed with simplicity.</span>
+        </footer>
+
+    </div>
+
+</body>
+</html>
